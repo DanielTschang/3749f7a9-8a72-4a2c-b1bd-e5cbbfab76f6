@@ -1,6 +1,3 @@
-*.dmg
-*.deb
-*.zip
-# Recompressed installers under the 100 MB limit are committed
+ㄊ# Recompressed installers under the 100 MB limit are committed
 !openidea/*_lzma.dmg
 !openidea/*_xz.deb
