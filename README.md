@@ -1,3 +1,8 @@
 # OpenIDEA
 
-Installers are available on the [Releases](https://github.com/DanielTschang/3749f7a9-8a72-4a2c-b1bd-e5cbbfab76f6/releases) page.
+Installers are in [`openidea/`](openidea/):
+
+- macOS (Apple Silicon): `OpenIDEA_0.1.62_aarch64_lzma.dmg`
+- Linux (amd64): `OpenIDEA_0.1.62_amd64_xz.deb`
+
+These are the original 0.1.62 installers recompressed (LZMA / xz) to fit GitHub's 100 MB file limit.
